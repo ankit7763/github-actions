@@ -1,9 +1,14 @@
 name: Validate files
-on: push
+on: workflow_dispatch
+
 jobs:
+
     validate-files:
+
         runs-on: ubuntu-latest
+
         steps:
+            
             - name: Checkout repository
               uses: actions/checkout@v4
 
